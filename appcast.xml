@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>NotchCanvas</title>
         <item>
-            <title>2.1.2</title>
-            <pubDate>Tue, 01 Dec 2026 16:53:46 +0530</pubDate>
-            <sparkle:version>113</sparkle:version>
-            <sparkle:shortVersionString>2.1.2</sparkle:shortVersionString>
+            <title>2.1.3</title>
+            <pubDate>Tue, 01 Dec 2026 17:11:31 +0530</pubDate>
+            <sparkle:version>114</sparkle:version>
+            <sparkle:shortVersionString>2.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Keeps the notch aligned with the camera housing on MacBook displays when locking and unlocking the Mac.
+            <description sparkle:format="plain-text"><![CDATA[Fits the notch overlay to shorter displays and restores the original desktop window after unlocking.
 ]]></description>
-            <enclosure url="https://github.com/Anubhab08/NotchCanvas-Updates/releases/download/v2.1.2-113/NotchCanvas-2.1.2-113-universal.dmg" length="13262020" type="application/octet-stream" sparkle:edSignature="Ti4C34B1XHVdomkgP6LUsHiXCgM5GVfbF07+BPUYQv2MfryHgfWstBVcZuvlGp43rmlvXfDWRFX661VZRGAUBA=="></enclosure>
+            <enclosure url="https://github.com/Anubhab08/NotchCanvas-Updates/releases/download/v2.1.3-114/NotchCanvas-2.1.3-114-universal.dmg" length="13263725" type="application/octet-stream" sparkle:edSignature="XHIljNsxvzgaUQ7bKjo5QnB215fCXPN5jO3jGHqcv0ccTQfAySNFzOQ8IH51AcjsGlrlyUdDLzFaHmkqlfGrBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: o/lfQGyN6hKeXHRDZihOB8D6VhJdB+qkWj8WicX9eztgC1EZWYsLYO8WqSlmqma/d+rJL+jCRKWpDfbuIvBZCQ==
-length: 1264
+edSignature: GnxKIRb8eVNJvM17iJafvBVHa0padgKuBp/qAGwAp7x7Pf3Qh++ZazSyPIK8tT81mGC9fHAIl9Gmyg3HrPghCw==
+length: 1261
 -->
