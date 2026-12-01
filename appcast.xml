@@ -4,19 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>NotchCanvas</title>
         <item>
-            <title>2.1.1</title>
-            <pubDate>Tue, 01 Dec 2026 16:12:41 +0530</pubDate>
-            <sparkle:version>112</sparkle:version>
-            <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+            <title>2.1.2</title>
+            <pubDate>Tue, 01 Dec 2026 16:53:46 +0530</pubDate>
+            <sparkle:version>113</sparkle:version>
+            <sparkle:shortVersionString>2.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[The Liquid Glass notch now stays black through most of the panel and fades into a softly frosted bottom edge.
-
-Recent Apps icons render more clearly. Launching a game restores its larger play area, while the Games library keeps the usual notch size.
+            <description sparkle:format="plain-text"><![CDATA[Keeps the notch aligned with the camera housing on MacBook displays when locking and unlocking the Mac.
 ]]></description>
-            <enclosure url="https://github.com/Anubhab08/NotchCanvas-Updates/releases/download/v2.1.1-112/NotchCanvas-2.1.1-112-universal.dmg" length="13261693" type="application/octet-stream" sparkle:edSignature="TIAVVhnh1I08j3HpUU8gCkrm0n+Ng1PbaKsbfBfUwdYsWUcVM0szPfc5zvGfHBUDzZL+p+HUVL7CYEA0DzFFCg=="></enclosure>
+            <enclosure url="https://github.com/Anubhab08/NotchCanvas-Updates/releases/download/v2.1.2-113/NotchCanvas-2.1.2-113-universal.dmg" length="13262020" type="application/octet-stream" sparkle:edSignature="Ti4C34B1XHVdomkgP6LUsHiXCgM5GVfbF07+BPUYQv2MfryHgfWstBVcZuvlGp43rmlvXfDWRFX661VZRGAUBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nwDbs2ugJ8TzJruj5GPCae7f/61mddN60TbDhD4DkmZxvjlu/U0T3a5kBv6KL1LOoxJI2WZQMij2C57urxO5DQ==
-length: 1410
+edSignature: o/lfQGyN6hKeXHRDZihOB8D6VhJdB+qkWj8WicX9eztgC1EZWYsLYO8WqSlmqma/d+rJL+jCRKWpDfbuIvBZCQ==
+length: 1264
 -->
