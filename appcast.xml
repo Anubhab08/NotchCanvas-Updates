@@ -4,29 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>NotchCanvas</title>
         <item>
-            <title>2.0.2</title>
-            <pubDate>Tue, 24 Nov 2026 17:17:46 +0530</pubDate>
-            <sparkle:version>110</sparkle:version>
-            <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+            <title>2.1.0</title>
+            <pubDate>Tue, 01 Dec 2026 10:13:17 +0530</pubDate>
+            <sparkle:version>111</sparkle:version>
+            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[NotchCanvas 2.0.2
+            <description sparkle:format="plain-text"><![CDATA[Configure up to six widgets in the notch and reorder them in Edit widgets. Open the editor from Settings or the notch context menu.
 
-The lock-screen music player now uses clear Liquid Glass instead of frosted widget glass, without the notch's black fade.
+New widgets include App Launcher, Gallery for selected photos, Calendar, Weather, Quick Notes, PDF Compressor, Ideas, Teleprompter and Mirror. The tray holds files locally for dragging into other apps.
 
-Restores extension-free system Now Playing integration in the website edition on macOS 15.4 and later, including compatible browser media. The lock-screen player works independently of the Reminders or Player tab selection.
+The expanded notch keeps a consistent size across widget tabs. Reminders wrap up to three lines, and screenshot previews stay on the display where they were captured. AirPods and other passive status cues now let you open the notch without waiting for the cue to clear.
 
-Adds reminder status labels that sync through Reminders Notes while preserving your existing notes. Hides the compact content cue on secondary displays without changing the primary notch or expanded views.
-
-Shows recent Codex chats with their chat names, improves active-session detection for long conversations, and refines agent usage and reminder text sizing.
-
-Introduces a one-time agent approval setup prompt after welcome or update. Agent approvals remain opt-in and require a supported local hook; installing the app alone does not connect arbitrary desktop chats.
-
-Liquid Glass requires macOS 26 or later. Earlier systems use a native material fallback. Agent approval actions require a supported, explicitly connected provider hook.
+The direct-download edition includes the Music widget and lock-screen playback controls. The Mac App Store edition uses Apple's update channel.
 ]]></description>
-            <enclosure url="https://github.com/Anubhab08/NotchCanvas-Updates/releases/download/v2.0.2-110/NotchCanvas-2.0.2-110-universal.dmg" length="12525448" type="application/octet-stream" sparkle:edSignature="iCBxxmQ+oV96ysuONJ66Kwcaa5osk+tjtqeVOxDOxHuBEaa413Be4Nx2fOkWlLlhioI9jX2CWra1++wg56qdDQ=="></enclosure>
+            <enclosure url="https://github.com/Anubhab08/NotchCanvas-Updates/releases/download/v2.1.0-111/NotchCanvas-2.1.0-111-universal.dmg" length="13266876" type="application/octet-stream" sparkle:edSignature="9DwJgkLgtG2fKWYKsddqfEV9MbI4NQpO2Y7iSszY+pbeGU+xRD7CjGNtYj5fGysp8yPdHUgGsZW+W67IQ+xOCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Nckdqny28TSPkTqByINBGQYn5nIseS1XKajAgfBjrDhhI7tJlM69h3njpmz7pu0Q0SO2w9peqgQMtNrt1AOXAQ==
-length: 2269
+edSignature: E1r2Mu+7djZU9ppWXSlaZUs5ngKw0VNbtk+JmXOkww11KxEmgYymx86L3IcBsDSrLXcY3rK4ukE0O1voIr0bAQ==
+length: 1911
 -->
